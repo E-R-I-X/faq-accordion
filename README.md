@@ -21,7 +21,7 @@ This is a solution to the [FAQ accordion challenge on Frontend Mentor](https://w
 
 ### Links
 
-- Live Site URL:[Live-Site]()
+- Live Site URL: [Live-Site](https://faq-accordion-two-vert.vercel.app/)
 
 ## My process
 
